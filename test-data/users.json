@@ -1,0 +1,10 @@
+{
+  "validUser": {
+    "username": "demo.valid@example.test",
+    "password": "not-a-real-password"
+  },
+  "invalidUser": {
+    "username": "demo.invalid@example.test",
+    "password": "wrong-demo-value"
+  }
+}
